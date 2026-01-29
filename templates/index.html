@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Career Path Predictor</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("https://images.unsplash.com/photo-1519389950473-47ba0277781c");
+    background-size:cover;
+    background-position:center;
+    animation: fadeIn 1.5s ease-in;
+}
+
+/* Glass Card */
+.container{
+    width:90%;
+    max-width:900px;
+    padding:35px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+    color:#fff;
+    animation: slideUp 1.2s ease;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    font-weight:600;
+}
+
+h3{
+    margin:25px 0 10px;
+    border-left:4px solid #00e5ff;
+    padding-left:10px;
+    font-weight:500;
+}
+
+label{
+    font-size:14px;
+}
+
+input, select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    background:rgba(255,255,255,0.85);
+}
+
+input:focus, select:focus{
+    box-shadow:0 0 8px #00e5ff;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(135deg, #00e5ff, #00c853);
+    color:#000;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 8px 20px rgba(0,229,255,0.6);
+}
+
+/* Animations */
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes slideUp{
+    from{transform:translateY(40px); opacity:0;}
+    to{transform:translateY(0); opacity:1;}
+}
+
+/* Responsive */
+@media(max-width:600px){
+    .container{
+        padding:20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>🚀 AI Career Path Predictor</h2>
+
+    <form method="post">
+
+        <h3>Personal Information</h3>
+
+        <label>Age</label>
+        <input type="number" name="inp1" required>
+
+        <label>Education Level</label>
+        <select name="inp2">
+            <option>10th</option>
+            <option>12th</option>
+            <option>Diploma</option>
+            <option>UG</option>
+            <option>PG</option>
+        </select>
+
+        <label>Stream / Branch</label>
+        <select name="inp3">
+            <option>Science</option>
+            <option>Commerce</option>
+            <option>Arts</option>
+            <option>CS</option>
+            <option>IT</option>
+            <option>Mech</option>
+        </select>
+
+        <h3>Academic Performance</h3>
+
+        <label>10th Percentage</label>
+        <input type="number" name="inp4">
+
+        <label>12th / Diploma Percentage</label>
+        <input type="number" name="inp5">
+
+        <label>Current CGPA / Percentage</label>
+        <input type="number" name="inp6">
+
+        <h3>Skills</h3>
+
+        <label>Technical Skills</label>
+        <select name="inp7">
+            <option>Python</option>
+            <option>Java</option>
+            <option>SQL</option>
+            <option>ML</option>
+            <option>Web Dev</option>
+            <option>Other</option>
+        </select>
+
+        <label>Soft Skills</label>
+        <select name="inp8">
+            <option>Communication</option>
+            <option>Leadership</option>
+            <option>Problem Solving</option>
+        </select>
+
+        <label>Skill Level</label>
+        <select name="inp9">
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+        </select>
+
+        <h3>Interests</h3>
+
+        <label>Interest Domain</label>
+        <select name="inp10">
+            <option>AI</option>
+            <option>Data Science</option>
+            <option>Web Dev</option>
+            <option>Cyber Security</option>
+            <option>Management</option>
+            <option>Design</option>
+        </select>
+
+        <label>Preferred Work Type</label>
+        <select name="inp11">
+            <option>Coding</option>
+            <option>Analysis</option>
+            <option>Research</option>
+            <option>Teaching</option>
+            <option>Business</option>
+        </select>
+
+        <h3>Availability</h3>
+
+        <label>Daily Study Hours</label>
+        <input type="number" name="inp12">
+
+        <label>Learning Mode</label>
+        <select name="inp13">
+            <option>Video</option>
+            <option>Reading</option>
+            <option>Projects</option>
+        </select>
+
+        <button type="submit">Predict Career Path 🔮</button>
+
+    </form>
+</div>
+
+</body>
+</html>
